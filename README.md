@@ -8,6 +8,6 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
   - les notes,
   - les articles,
   - les rapports et
-  -  la documentation.
+  - la documentation.
   - *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.
 Petit mémo [ici](https://www.markdownlang.com/fr/cheatsheet/)
